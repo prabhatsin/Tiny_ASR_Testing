@@ -1,0 +1,6 @@
+tinyasr/
+.venv/
+data/
+results/*.jsonl
+__pycache__/
+*.wav
