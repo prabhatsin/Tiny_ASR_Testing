@@ -1,0 +1,4 @@
+numpy
+jiwer
+whisper-normalizer
+huggingface_hub
